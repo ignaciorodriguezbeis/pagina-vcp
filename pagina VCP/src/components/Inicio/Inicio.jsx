@@ -19,7 +19,7 @@ function Inicio() {
 
                     <div className="button-group">
                         <button type="button" className="btn-1">Qué hacer hoy?</button>
-                        <button type="button" className="btn-2">Servicios destacados</button>
+                        <button type="button" className="btn-2">Anuncia gratis tu negocio</button>
                     </div>
                 </div>
             </header>
