@@ -64,65 +64,7 @@ function Inicio() {
                     </div>
                 </a>
 
-                <div className="servs">
-                    <div>
-                        <h2>servicios destacados</h2>
-                        <button>Ver Ofertas</button>
-                    </div>
-                    <p>Los espacios destacados corresponden a comercios anunciantes de CarlosPaz.com. </p>
-                    <div className="card-servs">
-                        <div >
-                            <p>hoteles</p>
-                            <span>destacado</span>
-                            <h3>Hotel Portal de las Sierras</h3>
-                            <p>Hotel 3 estrellas frente al lago, con pileta climatizada y desayuno buffet incluido.</p>
-                            <h4>Desde $48.000 / noche</h4>
-                            <p>+54 3541 42-1000</p>
-                        </div>
-                        <div>
-                            <p>hoteles</p>
-                            <span>destacado</span>
-                            <h3>Hotel Portal de las Sierras</h3>
-                            <p>Hotel 3 estrellas frente al lago, con pileta climatizada y desayuno buffet incluido.</p>
-                            <h4>Desde $48.000 / noche</h4>
-                            <p>+54 3541 42-1000</p>
-                        </div>
-                        <div>
-                            <p>hoteles</p>
-                            <span>destacado</span>
-                            <h3>Hotel Portal de las Sierras</h3>
-                            <p>Hotel 3 estrellas frente al lago, con pileta climatizada y desayuno buffet incluido.</p>
-                            <h4>Desde $48.000 / noche</h4>
-                            <p>+54 3541 42-1000</p>
-                        </div>
-                        <div>
-                            <p>hoteles</p>
-                            <span>destacado</span>
-                            <h3>Hotel Portal de las Sierras</h3>
-                            <p>Hotel 3 estrellas frente al lago, con pileta climatizada y desayuno buffet incluido.</p>
-                            <h4>Desde $48.000 / noche</h4>
-                            <p>+54 3541 42-1000</p>
-                        </div>
-                        <div>
-                            <p>hoteles</p>
-                            <span>destacado</span>
-                            <h3>Hotel Portal de las Sierras</h3>
-                            <p>Hotel 3 estrellas frente al lago, con pileta climatizada y desayuno buffet incluido.</p>
-                            <h4>Desde $48.000 / noche</h4>
-                            <p>+54 3541 42-1000</p>
-                        </div>
-                        <div>
-                            <p>hoteles</p>
-                            <span>destacado</span>
-                            <h3>Hotel Portal de las Sierras</h3>
-                            <p>Hotel 3 estrellas frente al lago, con pileta climatizada y desayuno buffet incluido.</p>
-                            <h4>Desde $48.000 / noche</h4>
-                            <p>+54 3541 42-1000</p>
-                        </div>
-
-                    </div>
-
-                </div>
+                
 
                 <a className="publi2" to="/publicidad">
                     <div>

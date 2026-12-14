@@ -9,7 +9,7 @@
    width: 100%;
    box-sizing: border-box;
    padding: 18px clamp(18px, 2.5vw, 28px);
-   background: linear-gradient(90deg, rgba(26, 53, 68, 0.98), rgba(40, 66, 81, 0.92));
+   background: linear-gradient(90deg, #b8b8c0, #04082D, #01051d);
    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.14);
 }
 

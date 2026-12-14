@@ -23,7 +23,7 @@ import bares from '../Gastronomia/bares.jsx';
 import heladerias from '../Gastronomia/heladerias.jsx';
 import cafeterias from '../Gastronomia/cafeterias.jsx';
 import cervecerias from '../Gastronomia/cervecerias.jsx';
-
+ 
 import logo from '../../assets/img/cucu_logo.jpg';
 
 function Navbar() {
@@ -148,7 +148,7 @@ function Navbar() {
                     </li>
                 </ul>
                 <ul className="list-container">
-                    <li className="list-header">
+                    {/* <li className="list-header">
                         <Link to="/agenda">Agenda</Link>
                         <ul>
                             <li>
@@ -166,7 +166,7 @@ function Navbar() {
 
                         </ul>
 
-                    </li>
+                    </li> */}
                 </ul>
                 <Link className="nav-direct-link" to="/servicios">Servicios</Link>
             </div>
