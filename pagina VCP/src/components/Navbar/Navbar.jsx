@@ -24,7 +24,7 @@ import heladerias from '../Gastronomia/heladerias.jsx';
 import cafeterias from '../Gastronomia/cafeterias.jsx';
 import cervecerias from '../Gastronomia/cervecerias.jsx';
  
-import logo from '../../assets/img/cucu_logo.jpg';
+import logo from '../../assets/img/Logo_holacarlospaz.png';
 
 function Navbar() {
     const { user, login } = useAuth();
@@ -74,7 +74,7 @@ function Navbar() {
                 <Link to="/" className="logo-link" aria-label="Inicio">
                     <img src={logo} alt="Logo" className="logo" />
                 </Link>
-                <Link to="/" className="logoname">CarlosPaz<span>.com</span></Link>
+                <Link to="/" className="logoname">HolaCarlosPaz</Link>
             </div>
 
             <div className="navbar">

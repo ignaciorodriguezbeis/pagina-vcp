@@ -1,120 +1,112 @@
 import { Link } from 'react-router-dom';
 
-import "./Inicio.css"
+import './Inicio.css';
 
 import inicio1 from '../../assets/img/embudo.png';
+import inicio2 from '../../assets/img/img_vcp1.png';
 import inicio3 from '../../assets/img/costa.png';
 import inicio4 from '../../assets/img/puente-urbano.png';
 import inicio6 from '../../assets/img/puente-uruguai.png';
 import inicio7 from '../../assets/img/VCPinicioportal.jpg';
+import cucu from '../../assets/img/cucu_logo.jpg';
+import lagocentro from '../../assets/img/lagocentro.jpg';
+import iglesia from '../../assets/img/vcp-postal.webp';
 
 function Inicio() {
     return (
-        <body>
+        <div className="inicio-page">
             <header className="inicio" style={{ backgroundImage: `url(${inicio7})` }}>
                 <div className="inicio-text">
-                    <div className="inicio-subtitle">Villa Carlos Paz - Córdoba</div>
-                    <h1>Todo para tu estadía en Villa Carlos Paz</h1>
-                    <p>Información actualizada sobre alojamiento, excursiones, espectáculos y gastronomía. Ya sea que vengas en pareja, con niños o en grupo, acá encontrás todo para planificar tu viaje.</p>
-
+                    <h1>Todo Villa Carlos Paz,<spam className="heading-mark">en un solo lugar</spam></h1>
+                    <p>Alojamiento, gastronomía, actividades, espectáculos y mucho más.</p>
                     <div className="button-group">
                         <button type="button" className="btn-1">Qué hacer hoy?</button>
-                        <button type="button" className="btn-2">Anuncia gratis tu negocio</button>
+                        <button type="button" className="btn-2">Anunciar gratis tu negocio</button>
                     </div>
+                </div>
+                <div className="inicio-banner-container">
+                    <img src={inicio2} alt="Villa Carlos Paz" />
                 </div>
             </header>
 
             <main className="main-inicio">
+                <section>
+                    <div className="section-heading">
+                        <h2><span className="heading-mark">⌁</span> Planificá tu viaje</h2>
+                        <p>Elegí una categoría para empezar</p>
+                    </div>
 
-                <h2>Planificá tu Viaje</h2>
-                <p>elegi una categoria para empezar</p>
+                    <div className="card-plan">
+                        <article className="card">
+                            <img src={inicio1} alt="Alojamiento" />
+                            <h4>Donde alojarte</h4>
+                            <p>Hoteles, cabañas, hostels y campings</p>
+                            <Link className="card-link" to="/alojamientos">Ver más</Link>
+                        </article>
+                        <article className="card">
+                            <img src={inicio6} alt="Que hacer" />
+                            <h4>Que hacer</h4>
+                            <p>Excursiones, espectáculos y aventura</p>
+                            <Link className="card-link" to="/actividades">Ver más</Link>
+                        </article>
+                        <article className="card">
+                            <img src={inicio3} alt="Donde comer" />
+                            <h4>Donde comer</h4>
+                            <p>Parrillas, cafés y cervecerías</p>
+                            <Link className="card-link" to="/gastronomia">Ver más</Link>
+                        </article>
+                        <article className="card">
+                            <img src={inicio4} alt="Espectáculos" />
+                            <h4>Espectáculos</h4>
+                            <p>Teatros, eventos y espectáculos</p>
+                            <Link className="card-link" to="/espectaculos">Ver más</Link>
+                        </article>
+                    </div>
+                </section>
 
-                <div className="card-plan">
-                    <div className="card">
-                        <img src={inicio1} />
-                        <h4>donde alojarte</h4>
-                        <p>Hoteles, cabañas, hostels y campings</p>
-                        <Link className="card-link" to="/alojamientos">Ver más</Link>
-                    </div>
-                    <div className="card">
-                        <img src={inicio6} />
-                        <h4>que hacer</h4>
-                        <p>Excursiones, espectáculos y aventura</p>
-                        <Link className="card-link" to="/actividades">Ver más</Link>
-                    </div>
-                    <div className="card">
-                        <img src={inicio3} />
-                        <h4>donde comer</h4>
-                        <p>Parrillas, cafés y cervecerías</p>
-                        <Link className="card-link" to="/gastronomia">Ver más</Link>
-                    </div>
-                    <div className="card">
-                        <img src={inicio4} />
-                        <h4>espectáculos</h4>
-                        <p>Descuentos verificados de la temporada</p>
-                        <Link className="card-link" to="/espectaculos">Ver más</Link>
-                    </div>
+                <div className="publi1" aria-label="Espacio disponible para publicidad">
+                    Espacio disponible para Publicidad
                 </div>
 
-                <a className="publi1" to="/publicidad">
-                    <div>
-                        <h5>publicidad</h5>
-                        <h6>espacio publicitario</h6>
-                        <p>tu marca acá anuncia con nosotros</p>
+                <section className="imprecindibles">
+                    <div className="section-heading">
+                        <h2><span className="heading-mark">⌁</span> Descubrí Villa Carlos Paz</h2>
+                        <p>Lo que no te podés perder en tu visita</p>
                     </div>
-                </a>
-
-                
-
-                <a className="publi2" to="/publicidad">
-                    <div>
-                        <h5>publicidad</h5>
-                        <h6>espacio publicitario</h6>
-                        <p>tu marca acá anuncia con nosotros</p>
-                    </div>
-                </a>
-
-                <div className="imprecindibles">
-                    <h2>Imprescindibles de Villa Carlos Paz</h2>
-                    <p>Lo que no te podés perder en tu visita</p>
                     <div className="imprecindibles-container">
-                        <div className="card-impre">
-                            <img src="" alt="" />
-                            <h3>Reloj Cucú</h3>
-                            <p>El emblema de la ciudad: el único reloj cucú de estilo alpino.</p>
-                        </div>
-                        <div className="card-impre">
-                            <img src="" alt="" />
-                            <h3>Aerosilla al Cerro de la Cruz</h3>
-                            <p>Vistas de 360° del lago San Roque y todo el Valle de Punilla.</p>
-                        </div>
-                        <div className="card-impre">
-                            <img src="" alt="" />
-                            <h3>Costanera del Lago San Roque</h3>
-                            <p>Atardeceres, deportes náuticos y paseos junto al agua.</p>
-                        </div>
-                        <div className="card-impre">
-                            <img src="" alt="" />
-                            <h3>Villa Carlos Paz de noche</h3>
-                            <p>Teatros, gastronomía y el puente iluminado sobre el lago.</p>
-                        </div>
+                        <article className="card-impre">
+                            <img src={cucu} alt="Reloj Cucú" />
+                            <div className="card-impre-content">
+                                <h3>Cerro de la Cruz</h3>
+                                <p>Vista de toda la ciudad</p>
+                                <Link className="card-impre-link" to="/paseos">Ver más <span>⌄</span></Link>
+                            </div>
+                        </article>
+                        <article className="card-impre">
+                            <img src={lagocentro} alt="Costanera Lago San Roque" />
+                            <div className="card-impre-content">
+                                <h3>Costanera Lago San Roque</h3>
+                                <p>Paseos</p>
+                                <Link className="card-impre-link" to="/paseos">Ver más <span>⌄</span></Link>
+                            </div>
+                        </article>
+                        <article className="card-impre">
+                            <img src={iglesia} alt="Parque Estancia La Quinta" />
+                            <div className="card-impre-content">
+                                <h3>Parque Estancia La Quinta</h3>
+                                <p>Paseos</p>
+                                <Link className="card-impre-link" to="/naturaleza">Ver más <span>⌄</span></Link>
+                            </div>
+                        </article>
                     </div>
-                </div>
+                </section>
 
-                <div className="negocio">
-                    <h1>¿Tenés un negocio en Carlos Paz?</h1>
-                    <p>Aparecé como destacado en tu categoría y ganá visibilidad frente a miles de turistas que planifican su viaje cada temporada.</p>
-                    <button>Anunciá tu negocio</button>
+                <div className="publi2" aria-label="Espacio disponible para publicidad">
+                    Espacio disponible para Publicidad
                 </div>
-
             </main>
-        </body>
-
-
-
-
-    )
+        </div>
+    );
 }
-
 
 export default Inicio;
