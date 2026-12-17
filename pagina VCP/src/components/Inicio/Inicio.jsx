@@ -32,7 +32,7 @@ function Inicio() {
             <main className="main-inicio">
                 <section>
                     <div className="section-heading">
-                        <h2><span className="heading-mark">⌁</span> Planificá tu viaje</h2>
+                        <h2><span className="heading-mark br-heading-mark" aria-hidden="true"><span className="br-mark1"></span><span className="br-mark2"></span><span className="br-mark3"></span></span>Planificá tu viaje</h2>
                         <p>Elegí una categoría para empezar</p>
                     </div>
 
@@ -70,7 +70,7 @@ function Inicio() {
 
                 <section className="imprecindibles">
                     <div className="section-heading">
-                        <h2><span className="heading-mark">⌁</span> Descubrí Villa Carlos Paz</h2>
+                        <h2><span className="heading-mark br-heading-mark" aria-hidden="true"><span className="br-mark1"></span><span className="br-mark2"></span><span className="br-mark3"></span></span>Descubrí Villa Carlos Paz</h2>
                         <p>Lo que no te podés perder en tu visita</p>
                     </div>
                     <div className="imprecindibles-container">
