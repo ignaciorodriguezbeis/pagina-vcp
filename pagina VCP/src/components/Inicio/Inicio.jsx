@@ -8,7 +8,7 @@ import inicio3 from '../../assets/img/costa.png';
 import inicio4 from '../../assets/img/puente-urbano.png';
 import inicio6 from '../../assets/img/puente-uruguai.png';
 import inicio7 from '../../assets/img/VCPinicioportal.jpg';
-import cucu from '../../assets/img/cucu_logo.jpg';
+import cucu from '../../assets/img/hotel-ventana.png';
 import lagocentro from '../../assets/img/lagocentro.jpg';
 import iglesia from '../../assets/img/vcp-postal.webp';
 
